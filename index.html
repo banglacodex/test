@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BartaProhor | Coming Soon</title>
+    <style>
+        :root {
+            --ink: #17202a;
+            --muted: #5d6877;
+            --paper: #fffaf1;
+            --accent: #c31f32;
+            --accent-dark: #961827;
+            --gold: #f3b53f;
+            --line: rgba(23, 32, 42, 0.12);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--ink);
+            background:
+                linear-gradient(135deg, rgba(195, 31, 50, 0.10), transparent 36%),
+                linear-gradient(315deg, rgba(243, 181, 63, 0.20), transparent 34%),
+                var(--paper);
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        .welcome {
+            width: min(960px, 100%);
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 300px;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .brand {
+            border-left: 6px solid var(--accent);
+            padding-left: 24px;
+        }
+
+        .eyebrow {
+            margin: 0 0 14px;
+            color: var(--accent-dark);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(44px, 8vw, 92px);
+            line-height: 0.95;
+            letter-spacing: 0;
+        }
+
+        .subtitle {
+            max-width: 640px;
+            margin: 24px 0 0;
+            color: var(--muted);
+            font-size: clamp(18px, 2.4vw, 24px);
+            line-height: 1.5;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 34px;
+        }
+
+        .facebook-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 52px;
+            padding: 0 24px;
+            border-radius: 6px;
+            background: var(--accent);
+            color: #fff;
+            font-size: 17px;
+            font-weight: 700;
+            text-decoration: none;
+            box-shadow: 0 14px 30px rgba(195, 31, 50, 0.24);
+            transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+        }
+
+        .facebook-button:hover,
+        .facebook-button:focus-visible {
+            background: var(--accent-dark);
+            box-shadow: 0 16px 34px rgba(150, 24, 39, 0.28);
+            transform: translateY(-2px);
+        }
+
+        .facebook-button:focus-visible {
+            outline: 3px solid rgba(243, 181, 63, 0.8);
+            outline-offset: 4px;
+        }
+
+        .status {
+            padding: 28px;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.55);
+            box-shadow: 0 22px 60px rgba(23, 32, 42, 0.08);
+        }
+
+        .status strong {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--accent-dark);
+            font-size: 22px;
+        }
+
+        .status p {
+            margin: 0;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        @media (max-width: 760px) {
+            body {
+                place-items: start center;
+            }
+
+            .welcome {
+                grid-template-columns: 1fr;
+                gap: 28px;
+                padding-top: 48px;
+            }
+
+            .brand {
+                padding-left: 18px;
+            }
+
+            .facebook-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="welcome">
+        <section class="brand" aria-labelledby="page-title">
+            <p class="eyebrow">News portal coming soon</p>
+            <h1 id="page-title">BartaProhor</h1>
+            <p class="subtitle">
+                Our website is currently under maintenance. We will be back soon with news, updates, and stories for our readers.
+            </p>
+            <div class="actions">
+                <a class="facebook-button" href="https://www.facebook.com/bartaprohornews/?locale=bn_IN" target="_blank" rel="noopener noreferrer">
+                    Visit Facebook Page
+                </a>
+            </div>
+        </section>
+
+        <aside class="status" aria-label="Website status">
+            <strong>We are preparing the newsroom.</strong>
+            <p>For the latest posts and announcements, please follow BartaProhor on Facebook.</p>
+        </aside>
+    </main>
+</body>
+</html>
